@@ -1,79 +1,28 @@
+# Learning guides
 
-# Learning Documentation
+Work through these short guides in order, or jump to the topic you need. Lessons start with the big picture, then move into GitHub repositories and everyday project work.
 
-This directory contains guides for learning Git, GitHub and the development workflows used to manage software projects.
+## Foundations
 
-The materials support both complete beginners and developers who already know some programming.
+1. [Start with software development and version control](01-introduction.md)
+2. [Understand how Git works](02-understanding-git.md)
+3. [Get to know GitHub](03-understanding-github.md)
 
-## Available Guides
+## Your repository
 
-These guides are currently available:
+4. [Explore repositories and project structure](04-repositories-and-project-structure.md)
+5. [Write a helpful README](05-understanding-readme-files.md)
+6. [Manage files and folders](06-managing-files-and-folders.md)
+7. [Choose repository settings](07-understanding-repository-settings.md)
 
-1. [Introduction to Software Development and Version Control](01-introduction.md)
-2. [Understanding How Git Works](02-understanding-git.md)
-3. [Understanding GitHub](03-understanding-github.md)
-4. [Understanding Repositories and Project Structure](04-repositories-and-project-structure.md)
+## Practise as you go
 
-More guides will be added progressively.
+The [exercise collection](../exercises/README.md) includes a hands-on activity for each stage. You can use a repository created from this template to try the steps without changing your own projects.
 
-## Learning Roadmap
+## Learning at your pace
 
-### 01. Foundations
-- Introduction to Software Development
-- Understanding How Git Works
-- Understanding GitHub
+- New to programming? Start with guides 1–3, then continue in order.
+- Already comfortable with programming? Skim the first two and begin with the GitHub topics that are new to you.
+- Prefer learning by doing? Read a guide, try its matching exercise, then return to the next guide.
 
-### 02. GitHub Essentials
-- Understanding Repositories and Project Structure
-- Files and Folders
-- README Files
-- Repository Settings
-
-### 03. Git Fundamentals
-- Understanding Commits
-- Working with Branches
-- Merging Changes
-- Understanding Commit History
-
-### 04. Collaboration
-- Forks and Cloning
-- Pull Requests
-- Issues and Discussions
-- Reviewing Contributions
-- Resolving Merge Conflicts
-
-### 05. Developer Workflows
-- Conventional Commits
-- Git Command Line
-- Basic Git Workflows
-- Publishing with GitHub Pages
-
-## Learning Approaches
-
-### Complete Beginners
-
-Start with the foundations and follow the roadmap sequentially.
-
-The initial lessons use GitHub's web interface before introducing command-line operations.
-
-### Existing Beginner Developers
-
-You can skip introductory programming concepts and focus on Git, GitHub and collaborative development.
-
-## How to Use These Guides
-
-Each guide should include:
-
-- Learning objectives.
-- Concept explanations.
-- Step-by-step instructions.
-- Practical examples.
-- Common mistakes.
-- Exercises.
-- Expected outcomes.
-
-## Availability
-
-The roadmap describes the intended learning sequence. Not every guide is available yet.
-
-Learn progressively, practise independently and advance at your own pace.
+Each guide explains key terms, walks through examples, and points out common mistakes. GitHub's interface changes over time, so button labels may differ slightly from the screenshots or wording in a guide.

@@ -1,64 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A beginner's first website hosted on GitHub.">
-    <title>Hello World</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A friendly, practical path to learning Git and GitHub, one small step at a time.">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Hello World — Learn Git &amp; GitHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Hello World home"><span class="wordmark-mark">H<span>W</span></span><span>hello world<span class="wordmark-dot">.</span></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#lessons">Lessons</a>
+      <a href="#practice">Practice</a>
+      <a class="nav-cta" href="https://github.com/JJTGG/Hello-World" target="_blank" rel="noreferrer">View the repo <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-    <header class="header">
-        <a href="#" class="logo">HELLO<span>WORLD</span></a>
-        <span class="header-label">MY FIRST PROJECT</span>
-    </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> YOUR FIRST STEPS IN SOFTWARE</p>
+        <h1 id="hero-title">Make sense of<br>Git. <span>Make things.</span></h1>
+        <p class="hero-intro">A calm, hands-on guide to Git and GitHub. Learn the ideas, try them in a real repository, and keep what you build.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#lessons">Start learning <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#practice">Jump to an exercise <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>No setup needed. Start in your browser, at your own pace.</span></div>
+      </div>
+      <aside class="hero-card" aria-label="How the course works">
+        <div class="hero-card-top"><span class="mini-label">A SIMPLE LOOP</span><span class="live-dot" aria-hidden="true"></span></div>
+        <div class="loop-step"><span class="loop-num">01</span><span>Get the idea</span><span class="loop-icon" aria-hidden="true">◉</span></div>
+        <div class="loop-connector" aria-hidden="true"></div>
+        <div class="loop-step"><span class="loop-num">02</span><span>Try it yourself</span><span class="loop-icon" aria-hidden="true">↗</span></div>
+        <div class="loop-connector" aria-hidden="true"></div>
+        <div class="loop-step"><span class="loop-num">03</span><span>See what changed</span><span class="loop-icon" aria-hidden="true">✓</span></div>
+        <div class="hero-card-foot"><span>SMALL STEPS, REAL SKILLS</span><span>✳</span></div>
+      </aside>
+      <div class="hero-index" aria-hidden="true">LEARN BY DOING&nbsp; / &nbsp;01—07</div>
+    </section>
 
-    <main class="container">
-        <section class="hero">
-            <span class="tag">MY FIRST GITHUB PROJECT</span>
+    <section class="learning-path section-wrap" id="lessons" aria-labelledby="lessons-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LEARNING PATH <span class="eyebrow-line"></span></p><h2 id="lessons-title">Seven steps. One skill at a time.</h2></div>
+        <p class="section-aside">Start at the beginning or pick the topic you need. Each lesson opens in GitHub, where you can read the full guide.</p>
+      </div>
+      <div class="progress-panel" aria-live="polite">
+        <div class="progress-label"><span class="progress-symbol" aria-hidden="true">↗</span><div><strong>Your progress</strong><span id="progress-copy">Mark lessons as complete as you go.</span></div></div>
+        <div class="progress-meter" role="progressbar" aria-label="Lessons completed" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><span id="progress-fill"></span></div>
+        <span class="progress-count" id="progress-count">0 <span>/ 7</span></span>
+      </div>
 
-            <h1>Hello, World!</h1>
+      <div class="lesson-grid">
+        <article class="lesson-card" data-search="introduction software development version control beginner foundations">
+          <div class="lesson-meta"><span class="lesson-number">01</span><span class="lesson-tag">FOUNDATIONS</span></div>
+          <h3>Start with the big picture</h3><p>What software is, how it changes, and why version control helps.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/01-introduction.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="01" aria-pressed="false" aria-label="Mark lesson 1 complete">○</button></div>
+        </article>
+        <article class="lesson-card" data-search="git version control snapshots history commit working directory staging">
+          <div class="lesson-meta"><span class="lesson-number">02</span><span class="lesson-tag">FOUNDATIONS</span></div>
+          <h3>Understand how Git works</h3><p>See how Git tracks snapshots and helps you revisit your work.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/02-understanding-git.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="02" aria-pressed="false" aria-label="Mark lesson 2 complete">○</button></div>
+        </article>
+        <article class="lesson-card" data-search="github remote repositories collaboration cloud hosting">
+          <div class="lesson-meta"><span class="lesson-number">03</span><span class="lesson-tag">FOUNDATIONS</span></div>
+          <h3>Get to know GitHub</h3><p>Understand how GitHub builds on Git to share and collaborate.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/03-understanding-github.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="03" aria-pressed="false" aria-label="Mark lesson 3 complete">○</button></div>
+        </article>
+        <article class="lesson-card" data-search="repository files folders structure paths organization">
+          <div class="lesson-meta"><span class="lesson-number">04</span><span class="lesson-tag">YOUR REPOSITORY</span></div>
+          <h3>Find your way around a repository</h3><p>Learn how files, folders, paths, and project structure fit together.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/04-repositories-and-project-structure.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="04" aria-pressed="false" aria-label="Mark lesson 4 complete">○</button></div>
+        </article>
+        <article class="lesson-card" data-search="readme markdown documentation write project">
+          <div class="lesson-meta"><span class="lesson-number">05</span><span class="lesson-tag">YOUR REPOSITORY</span></div>
+          <h3>Write a helpful README</h3><p>Introduce your project with clear Markdown and useful details.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/05-understanding-readme-files.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="05" aria-pressed="false" aria-label="Mark lesson 5 complete">○</button></div>
+        </article>
+        <article class="lesson-card" data-search="manage files folders create edit rename delete github web">
+          <div class="lesson-meta"><span class="lesson-number">06</span><span class="lesson-tag">YOUR REPOSITORY</span></div>
+          <h3>Make changes with confidence</h3><p>Create, edit, move, and organize files in your repository.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/06-managing-files-and-folders.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="06" aria-pressed="false" aria-label="Mark lesson 6 complete">○</button></div>
+        </article>
+        <article class="lesson-card" data-search="settings visibility permissions security template pages branch rules">
+          <div class="lesson-meta"><span class="lesson-number">07</span><span class="lesson-tag">YOUR REPOSITORY</span></div>
+          <h3>Choose the right repository settings</h3><p>Explore visibility, access, templates, Pages, and safe defaults.</p>
+          <div class="lesson-bottom"><a class="lesson-link" href="https://github.com/JJTGG/Hello-World/blob/main/docs/07-understanding-repository-settings.md" target="_blank" rel="noreferrer">Read the lesson <span aria-hidden="true">↗</span></a><button class="complete-button" type="button" data-lesson="07" aria-pressed="false" aria-label="Mark lesson 7 complete">○</button></div>
+        </article>
+      </div>
+      <p class="privacy-note"><span aria-hidden="true">ⓘ</span> Your checkmarks stay in this browser. Nothing is sent to an account.</p>
+    </section>
 
-            <p class="intro">
-                Welcome to my first website.
-                I'm learning HTML, CSS and JavaScript
-                one step at a time.
-            </p>
+    <section class="practice-section" id="practice" aria-labelledby="practice-title">
+      <div class="section-wrap practice-wrap">
+        <div class="section-heading practice-heading">
+          <div><p class="eyebrow">PUT IT INTO PRACTICE <span class="eyebrow-line"></span></p><h2 id="practice-title">Reading is a start.<br><span>Making is how it sticks.</span></h2></div>
+          <p class="section-aside">Short, browser-first challenges give you something real to do after each topic. Begin with a practice copy of the template.</p>
+        </div>
+        <div class="exercise-grid">
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/01-first-repository.md" target="_blank" rel="noreferrer"><span class="exercise-number">01</span><span class="exercise-copy"><strong>Create your first repository</strong><span>Set it up and find your way around.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/02-first-commit.md" target="_blank" rel="noreferrer"><span class="exercise-number">02</span><span class="exercise-copy"><strong>Make a useful commit</strong><span>Change a file and save a clear snapshot.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/03-edit-files.md" target="_blank" rel="noreferrer"><span class="exercise-number">03</span><span class="exercise-copy"><strong>Improve your project files</strong><span>Edit the README and organize your work.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/04-create-a-branch.md" target="_blank" rel="noreferrer"><span class="exercise-number">04</span><span class="exercise-copy"><strong>Try a branch</strong><span>Make a change away from the main line.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/05-open-a-pull-request.md" target="_blank" rel="noreferrer"><span class="exercise-number">05</span><span class="exercise-copy"><strong>Open a pull request</strong><span>Explain and review your proposed change.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/06-merge-conflict.md" target="_blank" rel="noreferrer"><span class="exercise-number">06</span><span class="exercise-copy"><strong>Understand a merge conflict</strong><span>Resolve overlapping edits in a safe copy.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+          <a class="exercise-card" href="https://github.com/JJTGG/Hello-World/blob/main/exercises/07-publish-with-pages.md" target="_blank" rel="noreferrer"><span class="exercise-number">07</span><span class="exercise-copy"><strong>Publish your website</strong><span>Share your work with GitHub Pages.</span></span><span class="exercise-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="practice-foot"><span>YOU'RE NOT EXPECTED TO KNOW IT ALL YET.</span><span>JUST TAKE THE NEXT STEP&nbsp; ↗</span></div>
+      </div>
+    </section>
 
-            <button id="helloButton" class="button">
-                Say Hello
-            </button>
+    <section class="next-step section-wrap" aria-labelledby="next-title">
+      <div class="next-copy"><p class="eyebrow">READY WHEN YOU ARE</p><h2 id="next-title">Your first project<br>starts here.</h2><p>Make a copy, try the lessons, and change something just to see what happens.</p></div>
+      <a class="button button-dark" href="https://github.com/JJTGG/Hello-World/generate" target="_blank" rel="noreferrer">Use this template <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
 
-            <p id="message" class="message" aria-live="polite"></p>
-        </section>
-
-        <section class="features">
-            <article class="feature-card">
-                <span class="feature-number">01</span>
-                <h2>HTML</h2>
-                <p>Builds the structure and content of a webpage.</p>
-            </article>
-
-            <article class="feature-card">
-                <span class="feature-number">02</span>
-                <h2>CSS</h2>
-                <p>Controls the appearance, layout and design.</p>
-            </article>
-
-            <article class="feature-card">
-                <span class="feature-number">03</span>
-                <h2>JavaScript</h2>
-                <p>Adds interaction and functionality to a webpage.</p>
-            </article>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>Built with HTML, CSS and JavaScript.</p>
-        <p>My first step into GitHub.</p>
-    </footer>
-
+  <footer class="site-footer"><a class="footer-brand" href="#top">hello world<span>.</span></a><p>Made for curious beginners. Built with HTML, CSS &amp; JavaScript.</p><a href="https://github.com/JJTGG/Hello-World" target="_blank" rel="noreferrer">Open source on GitHub ↗</a></footer>
 </body>
 </html>
