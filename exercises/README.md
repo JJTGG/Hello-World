@@ -1,46 +1,32 @@
+# Practical exercises
 
-# Practical Exercises
+These browser-first challenges help you practise the ideas from the [learning guides](../docs/README.md). Use a copy of the Hello World template so you can experiment without changing another project.
 
-Welcome to the Hello World practical exercises.
+## Choose an exercise
 
-These exercises help you apply what you learn instead of simply reading documentation.
+| # | Exercise | You'll practise |
+|---|---|---|
+| 01 | [Create your first repository](01-first-repository.md) | Create a repository from a template and explore its files |
+| 02 | [Make your first commit](02-first-commit.md) | Edit a file and save a meaningful snapshot |
+| 03 | [Improve your project files](03-edit-files.md) | Update a README and organize your files |
+| 04 | [Try a branch](04-create-a-branch.md) | Develop a change on a separate line of work |
+| 05 | [Open a pull request](05-open-a-pull-request.md) | Describe and review a proposed change |
+| 06 | [Understand a merge conflict](06-merge-conflict.md) | Resolve overlapping edits in a practice copy |
+| 07 | [Publish your website](07-publish-with-pages.md) | Turn on GitHub Pages for your template copy |
 
-## Exercise Roadmap
+## What you need
 
-| Exercise | Topic |
-|---|---|
-| 01 | Create Your First Repository |
-| 02 | Make Your First Commit |
-| 03 | Edit Project Files |
-| 04 | Create a Branch |
-| 05 | Open a Pull Request |
-| 06 | Resolve a Merge Conflict |
-| 07 | Publish Your Website |
+- A GitHub account and a modern web browser.
+- A repository created from the [Hello World template](https://github.com/JJTGG/Hello-World/generate).
+- Time to experiment. You can pause and come back whenever you like.
 
-Exercises will be added progressively. Only attempt an exercise when its instruction file is available.
+The first activities use GitHub's website, so you do not need to install Git. Exercises 4–6 introduce branches and pull requests. Git command-line workflows can be added as a later learning path.
 
-## How Exercises Work
+## A good way to practise
 
-Each exercise should contain:
+1. Read the matching guide before starting.
+2. Follow the steps in your template copy and notice what each action changes.
+3. Use the expected outcome and verification checklist to check your work.
+4. If something goes wrong, use the guide to retrace your steps. A practice copy is safe to experiment with.
 
-- **Objective:** What you are expected to accomplish.
-- **Prerequisites:** What you should understand beforehand.
-- **Instructions:** Steps to complete the task.
-- **Expected Outcome:** What successful completion looks like.
-- **Verification:** How to check your work.
-
-## What You Need
-
-- A GitHub account.
-- A modern web browser.
-- This repository or a copy created from its template.
-
-The initial exercises use GitHub's web interface. Git CLI exercises will be introduced progressively.
-
-## Before Moving On
-
-Don't just copy instructions.
-
-Understand what each action does, why you're performing it and how to verify the result.
-
-Learn at your own pace.
+Some exercises use repository settings or publish a website. Apply those steps only to your practice copy, and review the visibility options before publishing.

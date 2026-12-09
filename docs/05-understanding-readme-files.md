@@ -298,6 +298,8 @@ Use an exclamation mark followed by alternative text and an image path:
 ![Project screenshot](assets/screenshots/homepage.png)
 ```
 
+Replace the example path with the location of an image in your own project.
+
 The alternative text helps describe the image to people using assistive technologies and when the image cannot be displayed.
 
 ### Inline Code
