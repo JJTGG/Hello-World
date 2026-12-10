@@ -6,7 +6,7 @@ Hello World is a beginner-friendly learning site for people getting started with
 
 ## Start learning
 
-Open [`index.html`](index.html) in a browser to preview the learning site, choose a lesson, and keep track of completed guides in that browser.
+Open [`index.html`]( https://jjtgg.github.io/Hello-World/) in a browser to preview the learning site, choose a lesson, and keep track of completed guides in that browser.
 
 New to Git and GitHub? Start with the [learning guides](docs/README.md) and try each matching [exercise](exercises/README.md) in a practice copy of this template.
 
