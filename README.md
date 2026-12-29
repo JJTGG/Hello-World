@@ -1,12 +1,20 @@
 # Hello World
 
+> **Learning resource:** seven guides and exercises, with a static learning site and browser-local progress.
+
+[Live project](https://jjtgg.github.io/Hello-World/)
+
+![Hello-World public interface](docs/portfolio/hello-world-portfolio-2026-12-29.jpg)
+
+*Public interface captured 29 December 2026.*
+
 **From your first repository to your first real project.**
 
 Hello World is a beginner-friendly learning site for people getting started with Git, GitHub, and software development. It pairs seven short guides with practical exercises and a small website built with HTML, CSS, and JavaScript.
 
 ## Start learning
 
-Open [`index.html`]( https://jjtgg.github.io/Hello-World/) in a browser to preview the learning site, choose a lesson, and keep track of completed guides in that browser.
+Open the [learning site](https://jjtgg.github.io/Hello-World/) in a browser to preview the learning site, choose a lesson, and keep track of completed guides in that browser.
 
 New to Git and GitHub? Start with the [learning guides](docs/README.md) and try each matching [exercise](exercises/README.md) in a practice copy of this template.
 
